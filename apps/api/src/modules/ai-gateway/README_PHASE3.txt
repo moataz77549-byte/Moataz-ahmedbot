@@ -1,0 +1,1 @@
+AI Gateway scaffold added. Implement providers: OpenAI, Gemini, OpenRouter, NVIDIA NIM.

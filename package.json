@@ -1,0 +1,16 @@
+{
+  "name": "moataz-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "turbo": "^2.9.18"
+  },
+  "packageManager": "pnpm@11.8.0"
+}
